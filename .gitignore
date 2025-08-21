@@ -1,0 +1,8 @@
+# Client
+/client/my-app/node_modules/
+/client/my-app/build/
+/client/my-app/.env
+
+# Server
+/server/node_modules/
+/server/.env
